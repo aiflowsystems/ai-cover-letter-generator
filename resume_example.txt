@@ -1,0 +1,3 @@
+John Doe
+Python Developer
+Experience with APIs and automation
